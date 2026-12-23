@@ -27,12 +27,13 @@ export type Database = {
           pdf_url: string | null
           publicado: boolean
           resumen: string
-          secciones: Json
+          secciones: NonNullable<Json>
           slug: string
           tags: string[]
           titulo: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           categoria?: string
           contenido?: string
@@ -45,7 +46,7 @@ export type Database = {
           pdf_url?: string | null
           publicado?: boolean
           resumen?: string
-          secciones?: Json
+          secciones?: NonNullable<Json>
           slug: string
           tags?: string[]
           titulo: string
@@ -63,7 +64,7 @@ export type Database = {
           pdf_url?: string | null
           publicado?: boolean
           resumen?: string
-          secciones?: Json
+          secciones?: NonNullable<Json>
           slug?: string
           tags?: string[]
           titulo?: string
@@ -73,21 +74,22 @@ export type Database = {
       }
       horario_tienda: {
         Row: {
-          bloques: Json
+          bloques: NonNullable<Json>
           id: string
           nota: string
           titulo: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
-          bloques?: Json
+          bloques?: NonNullable<Json>
           id?: string
           nota?: string
           titulo?: string
           updated_at?: string
         }
         Update: {
-          bloques?: Json
+          bloques?: NonNullable<Json>
           id?: string
           nota?: string
           titulo?: string
@@ -110,6 +112,7 @@ export type Database = {
           updated_at: string
           uso: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           detalle?: string
@@ -153,12 +156,13 @@ export type Database = {
           minutos: number
           publicado: boolean
           resumen: string
-          secciones: Json
+          secciones: NonNullable<Json>
           slug: string
           tags: string[]
           titulo: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           autor?: string
           categoria?: string
@@ -171,7 +175,7 @@ export type Database = {
           minutos?: number
           publicado?: boolean
           resumen?: string
-          secciones?: Json
+          secciones?: NonNullable<Json>
           slug: string
           tags?: string[]
           titulo: string
@@ -189,7 +193,7 @@ export type Database = {
           minutos?: number
           publicado?: boolean
           resumen?: string
-          secciones?: Json
+          secciones?: NonNullable<Json>
           slug?: string
           tags?: string[]
           titulo?: string
@@ -206,6 +210,7 @@ export type Database = {
           plaga_id: string
           tag: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -245,6 +250,7 @@ export type Database = {
           slug: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           combate?: string
           created_at?: string
@@ -282,6 +288,7 @@ export type Database = {
           planta_nombre: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           ciclo?: string | null
           created_at?: string
@@ -322,6 +329,7 @@ export type Database = {
           orden: number
           planta_id: string
         }
+        ComputedFields: never
         Insert: {
           combate?: string
           created_at?: string
@@ -358,6 +366,7 @@ export type Database = {
           plaga_id: string
           planta_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -409,6 +418,7 @@ export type Database = {
           temporada: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           calendario_key?: string | null
           categoria?: string
@@ -458,6 +468,7 @@ export type Database = {
           nombre: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -483,6 +494,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
