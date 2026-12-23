@@ -616,7 +616,7 @@ function FichaModal({ planta, onClose }: { planta: Plant; onClose: () => void })
       <div className="bg-background rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto relative shadow-2xl" onClick={(e) => e.stopPropagation()}>
         <button onClick={onClose} aria-label="Cerrar ficha" className="absolute top-4 right-4 p-2 rounded-full bg-background/80 hover:bg-muted z-10"><X className="h-4 w-4" /></button>
         <img src={planta.imagen} alt={planta.nombre} className="w-full h-64 object-cover" />
-        {planta.imagen.startsWith("/media/catalogo/") && (
+        {/^\/media\/catalogo\//.test(planta.imagen) && (
           <p className="px-5 pt-2 text-xs text-muted-foreground sm:px-8">
             Fotografía de referencia · <a href={`/media/catalogo/creditos.html#${encodeURIComponent(planta.id)}`} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Autor y licencia</a>
           </p>
