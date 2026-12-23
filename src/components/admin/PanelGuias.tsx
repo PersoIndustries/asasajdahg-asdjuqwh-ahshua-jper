@@ -32,7 +32,7 @@ export function PanelGuias() {
   const refrescar = async () => { await Promise.all([qc.invalidateQueries({ queryKey: ["admin", "guias"] }), qc.invalidateQueries({ queryKey: ["cms", "guias"] })]); };
   const guardar = useMutation({ mutationFn: async (f: Form) => {
     const { id, ...rest } = f;
-    const row = { ...rest, slug: f.slug.trim(), titulo: f.titulo.trim(), tags: f.tags.map((t) => t.trim()).filter(Boolean), imagen_url: f.imagen_url?.trim() || null, pdf_url: f.pdf_url?.trim() || null, secciones: f.secciones as unknown as Json };
+    const row = { ...rest, slug: f.slug.trim(), titulo: f.titulo.trim(), tags: f.tags.map((t) => t.trim()).filter(Boolean), imagen_url: f.imagen_url?.trim() || null, pdf_url: f.pdf_url?.trim() || null, secciones: f.secciones as unknown as Json[] };
     const result = id ? await supabase.from("guias").update(row).eq("id", id).select("id").single() : await supabase.from("guias").insert(row).select("id").single();
     if (result.error) throw result.error;
   }, onSuccess: async () => { setEdit(null); await refrescar(); }, onError: (e: Error) => setError(e.message) });

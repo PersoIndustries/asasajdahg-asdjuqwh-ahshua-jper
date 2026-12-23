@@ -1,4 +1,6 @@
 # Mejoras pendientes
+- [ ] Seleccionar fotografías reales con licencia comercial para plantas sin imagen; conservar imágenes ya asignadas.
+- [ ] Guardar fotografías y créditos en el hosting, asignarlas en Supabase y comprobar catálogo en escritorio y móvil.
 - [ ] Verificar el aviso de contacto y las fichas enlazables en escritorio y móvil; cerrar esta continuación de producto y UX.
 - [ ] Editor de guías: crear, editar, borrar y publicar desde Supabase; enlazar en Tu Huerto y productos.
 - [ ] Verificar imagen por defecto en productos y materiales del gestor.

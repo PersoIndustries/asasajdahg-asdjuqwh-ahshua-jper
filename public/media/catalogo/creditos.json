@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "calçot",
+    "nombre": "Calçot",
+    "title": "File:Paret de calçots.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Paret_de_cal%C3%A7ots.jpg/960px-Paret_de_cal%C3%A7ots.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Paret_de_cal%C3%A7ots.jpg",
+    "author": "Laia Solanellas from Reus, Catalonia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "description": "Paret de calçots.",
+    "local": "/media/catalogo/calçot.webp",
+    "changes": "Redimensionada y convertida a WebP; recorte visual al mostrarse en el catálogo."
+  },
+  {
+    "slug": "boniato",
+    "nombre": "Boniato",
+    "title": "File:Ipomoea batatas 006.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Ipomoea_batatas_006.JPG/960px-Ipomoea_batatas_006.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Ipomoea_batatas_006.JPG",
+    "author": "Llez",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Ipomoea batatas , Convolvulaceae, Sweet Potato, storage roots; Karlsruhe, Germany. The plant is used in homeopathy as remedy: Ipomoea batatas (Ipom-b.)",
+    "local": "/media/catalogo/boniato.webp",
+    "changes": "Redimensionada y convertida a WebP; recorte visual al mostrarse en el catálogo."
+  },
+  {
+    "slug": "lechuga-romana",
+    "nombre": "Lechuga Romana",
+    "title": "File:Starr 070730-7911 Lactuca sativa.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Starr_070730-7911_Lactuca_sativa.jpg/960px-Starr_070730-7911_Lactuca_sativa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Starr_070730-7911_Lactuca_sativa.jpg",
+    "author": "Forest & Kim Starr",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "description": "Lactuca sativa (Romaine variety). Location: Maui, Foodland Pukalani",
+    "local": "/media/catalogo/lechuga-romana.webp",
+    "changes": "Redimensionada y convertida a WebP; recorte visual al mostrarse en el catálogo."
+  }
+]

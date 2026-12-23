@@ -217,6 +217,7 @@ export function imprimirFichaPlanta(
     ${planta.comoSeCome ? `<section class="bloque"><h2>Cómo se come</h2><p>${esc(planta.comoSeCome)}</p></section>` : ""}
     ${planta.curiosidades ? `<section class="bloque"><h2>Curiosidades</h2><p>${esc(planta.curiosidades)}</p></section>` : ""}
     ${bloquePlagas}
+    <p class="nota">Fotografías de referencia del catálogo: autores, fuentes y licencias en <a href="https://jardiper.es/media/catalogo/creditos.html">jardiper.es/media/catalogo/creditos.html</a>. No representan necesariamente el ejemplar o formato a la venta.</p>
     <p class="disclaimer">${esc(DISCLAIMER_FICHA)}</p>
   </td></tr></tbody>
 </table>
