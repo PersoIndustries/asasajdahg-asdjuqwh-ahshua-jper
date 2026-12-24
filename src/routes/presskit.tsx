@@ -11,7 +11,7 @@ export const Route = createFileRoute("/presskit")({
       {
         name: "description",
         content:
-          "Descarga el logotipo oficial de Jardiper en SVG vectorial y PNG de alta resolución (color, fondo oscuro, negro, blanco y verde) junto con la paleta de colores corporativos.",
+          "Descarga los logotipos de Jardiper en SVG y PNG: color, blanco para fondo oscuro, borde blanco, negro y verde, con o sin lema.",
       },
       { property: "og:title", content: "Press kit y logotipos · Jardiper SC" },
       {
@@ -49,11 +49,19 @@ const LOGO_VARIANTS: LogoVariant[] = [
   },
   {
     id: "oscuro",
-    title: "Color para fondo oscuro",
-    usage: "Para fotografías oscuras, cartelería nocturna o fondos oscuros.",
+    title: "Blanco para fondo oscuro",
+    usage: "Opción preferente sobre fondos oscuros: todo el logotipo en blanco, sin color.",
     darkSurface: true,
     svg: "/media/presskit/jardiper-logo-oscuro.svg",
     png: "/media/presskit/jardiper-logo-oscuro.png",
+  },
+  {
+    id: "borde-blanco",
+    title: "Color con borde blanco",
+    usage: "Segunda opción para fotografías y fondos oscuros: verde y negro con contorno blanco.",
+    darkSurface: true,
+    svg: "/media/presskit/jardiper-logo-borde-blanco.svg",
+    png: "/media/presskit/jardiper-logo-borde-blanco.png",
   },
   {
     id: "negro",
@@ -89,6 +97,7 @@ const BRAND_COLORS = [
 
 function PresskitPage() {
   const [copiedHex, setCopiedHex] = useState<string | null>(null);
+  const [withTagline, setWithTagline] = useState(false);
 
   function copyHex(hex: string) {
     if (typeof navigator !== "undefined" && navigator.clipboard) {
@@ -120,8 +129,20 @@ function PresskitPage() {
 
       <section className="space-y-6">
         <h2 className="font-serif text-2xl md:text-3xl text-foreground">Logotipos</h2>
+        <div className="flex flex-wrap gap-2" role="group" aria-label="Presentación del logotipo">
+          <Button variant={withTagline ? "outline" : "default"} aria-pressed={!withTagline} onClick={() => setWithTagline(false)}>Sin lema</Button>
+          <Button variant={withTagline ? "default" : "outline"} aria-pressed={withTagline} onClick={() => setWithTagline(true)}>Con lema</Button>
+        </div>
+        <p className="text-sm text-muted-foreground">Todas las versiones están disponibles con o sin «Jardinería · Viveros · Medio Ambiente».</p>
         <div className="grid gap-6 md:grid-cols-2">
-          {LOGO_VARIANTS.map((v) => (
+          {LOGO_VARIANTS.map((variant) => {
+            const v = withTagline ? {
+              ...variant,
+              svg: variant.svg.replace(".svg", "-con-lema.svg"),
+              png: variant.png.replace(".png", "-con-lema.png"),
+              pngSmall: undefined,
+            } : variant;
+            return (
             <article key={v.id} className="rounded-2xl border border-border/60 bg-card overflow-hidden flex flex-col">
               <div
                 className={
@@ -130,7 +151,7 @@ function PresskitPage() {
                     : "bg-background px-8 py-12 flex items-center justify-center min-h-44 border-b border-border/40"
                 }
               >
-                <img src={v.svg} alt={`Logotipo de Jardiper — ${v.title}`} className="h-16 md:h-20 w-auto max-w-full object-contain" />
+                <img src={v.svg} alt={`Logotipo de Jardiper — ${v.title}${withTagline ? " con lema" : ""}`} width={3552} height={withTagline ? 1420 : 1079} loading="lazy" className="h-24 md:h-28 w-full max-w-full object-contain" />
               </div>
               <div className="p-6 space-y-4 flex-1 flex flex-col justify-between">
                 <div className="space-y-1">
@@ -158,7 +179,8 @@ function PresskitPage() {
                 </div>
               </div>
             </article>
-          ))}
+            );
+          })}
         </div>
       </section>
 

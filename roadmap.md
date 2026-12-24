@@ -17,4 +17,5 @@
 - [ ] Publicar los cambios en Netlify para que la imagen esté disponible en jardiper.es (requiere despliegue externo).
 
 # Press kit y logotipos
+- [x] Actualizar fondo oscuro a blanco, añadir contorno blanco y todas las variantes con lema; verificar SVG, PNG y ZIP en escritorio y móvil y guardar en Git.
 - [x] Generar logotipos SVG vectoriales y PNG en alta resolución desde DoggyRegular.ttf (color, fondo oscuro, negro, blanco y verde) y crear la página `/presskit`.
