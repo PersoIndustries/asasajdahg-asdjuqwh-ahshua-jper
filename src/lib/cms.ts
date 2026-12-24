@@ -132,8 +132,8 @@ export function plantToRow(p: Plant, extra?: { orden?: number; esTemporada?: boo
     nombre: p.nombre,
     nombre_cientifico: p.nombreCientifico ?? null,
     categoria: p.categoria,
-    // Las imágenes empaquetadas no tienen URL estable: se resuelven por slug.
-    imagen_url: p.imagen.startsWith("http") ? p.imagen : null,
+    // Conserva tanto las rutas del hosting como una URL introducida manualmente.
+    imagen_url: p.imagen.startsWith("/media/") || p.imagen.startsWith("http") ? p.imagen : null,
     descripcion: p.descripcion,
     curiosidades: p.curiosidades ?? null,
     como_se_come: p.comoSeCome ?? null,
@@ -259,7 +259,7 @@ export function noticiaToRow(n: Noticia) {
     titulo: n.titulo,
     resumen: n.resumen,
     categoria: n.categoria,
-    imagen_url: n.imagen.startsWith("http") ? n.imagen : null,
+    imagen_url: n.imagen.startsWith("/media/") || n.imagen.startsWith("http") ? n.imagen : null,
     autor: n.autor,
     fecha: n.fecha,
     minutos: n.minutos,

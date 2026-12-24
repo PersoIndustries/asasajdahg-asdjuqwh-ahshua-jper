@@ -50,9 +50,7 @@ export type Plant = {
   calendarioKey?: string;
 };
 
-// Imágenes botánicas placeholder (Unsplash CDN)
-const img = (id: string, w = 800) =>
-  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
+// Las imágenes se sirven desde el propio hosting, sin depender de una CDN externa.
 
 export const plantasDestacadas: Plant[] = [
   {
@@ -60,7 +58,7 @@ export const plantasDestacadas: Plant[] = [
     nombre: "Tomate",
     nombreCientifico: "Solanum lycopersicum",
     categoria: "hortícola",
-    imagen: img("1592841200221-a6898f307baa"),
+    imagen: "/media/catalogo/tomate.webp",
     descripcion: "Todas nuestras variedades de tomate: Rosa de Barbastro, pera, cherry, RAF, corazón de buey y de colgar.",
     curiosidades: "El Rosa de Barbastro es la variedad autóctona más apreciada del Somontano; se conserva desde principios del siglo XX.",
     comoSeCome:
@@ -122,7 +120,7 @@ export const plantasDestacadas: Plant[] = [
     nombre: "Lavanda",
     nombreCientifico: "Lavandula angustifolia",
     categoria: "aromática",
-    imagen: img("1595351298020-038700609878"),
+    imagen: "/media/catalogo/lavanda.webp",
     descripcion: "Aromática mediterránea, resistente a la sequía y muy melífera.",
     curiosidades: "Sus flores atraen abejas y ahuyentan mosquitos de manera natural.",
     comoSeCome:
@@ -135,7 +133,7 @@ export const plantasDestacadas: Plant[] = [
     nombre: "Olivo Empeltre",
     nombreCientifico: "Olea europaea",
     categoria: "árbol",
-    imagen: img("1445264718234-a623be589d37"),
+    imagen: "/media/catalogo/olivo.webp",
     descripcion: "Variedad autóctona del Bajo Aragón, produce aceite virgen extra afrutado.",
     curiosidades: "Puede vivir más de 500 años en las condiciones adecuadas.",
     comoSeCome:
@@ -148,7 +146,7 @@ export const plantasDestacadas: Plant[] = [
     nombre: "Rosal Trepador",
     nombreCientifico: "Rosa spp.",
     categoria: "arbusto",
-    imagen: img("1533616688419-b7a585564566"),
+    imagen: "/media/catalogo/rosal.webp",
     descripcion: "Ornamental clásico, ideal para pérgolas y muros soleados.",
     curiosidades: "Con buena poda puede florecer dos veces al año.",
     comoSeCome:
@@ -161,7 +159,7 @@ export const plantasDestacadas: Plant[] = [
     nombre: "Adelfa",
     nombreCientifico: "Nerium oleander",
     categoria: "arbusto",
-    imagen: img("1533050487297-09b450131914"),
+    imagen: "/media/catalogo/adelfa.webp",
     descripcion: "Arbusto muy resistente, florece todo el verano incluso en suelos pobres.",
     curiosidades: "Es tóxica al consumo pero muy segura como planta ornamental.",
     comoSeCome:
@@ -1148,7 +1146,7 @@ export const guias: Guia[] = [
     resumen: "Consejos de siembra, tutorado y prevención de mildiu para la variedad reina del huerto.",
     minutos: 7,
     categoria: "Huerto",
-    imagen: img("1592841200221-a6898f307baa"),
+    imagen: "/media/catalogo/tomate.webp",
     contenido:
       "El tomate es el cultivo estrella del verano en el Bajo Cinca. Con unos cuidados sencillos puedes conseguir cosechas abundantes desde julio hasta octubre.",
     secciones: [
@@ -1186,7 +1184,7 @@ export const guias: Guia[] = [
     resumen: "Prepara los esquejes, elige el momento y consigue una cosecha abundante.",
     minutos: 6,
     categoria: "Huerto",
-    imagen: img("1518977676601-b53f82aba655"),
+    imagen: "/media/catalogo/boniato.webp",
     contenido:
       "El boniato prefiere suelos sueltos y soleados. Prepara caballones de 30 cm y planta los esquejes en mayo cuando el suelo supere los 18°C.",
     secciones: [
@@ -1262,7 +1260,7 @@ export const guias: Guia[] = [
     resumen: "Cuando faltan abejas, un pincel y cinco minutos aseguran la cosecha.",
     minutos: 4,
     categoria: "Huerto",
-    imagen: img("1610348725531-843dff563e2c"),
+    imagen: "/media/catalogo/calabacin.webp",
     contenido:
       "Identifica flores macho (tallo fino y largo) y hembra (con calabacín pequeño en la base). Con un pincel suave transfiere el polen del macho a la hembra a primera hora de la mañana.",
     secciones: [
@@ -1293,7 +1291,7 @@ export const guias: Guia[] = [
     resumen: "Cuándo, cómo y con qué herramientas trabajar tus melocotoneros y perales.",
     minutos: 7,
     categoria: "Frutales",
-    imagen: img("1548613053-22087dd8edb8"),
+    imagen: "/media/guias/poda-frutales.webp",
     contenido:
       "La poda se realiza entre diciembre y febrero, en días sin heladas. Elimina ramas cruzadas, chupones y madera muerta.",
     secciones: [
