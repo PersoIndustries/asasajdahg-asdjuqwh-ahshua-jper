@@ -17,6 +17,7 @@ import { Route as BlogRouteImport } from './routes/blog'
 import { Route as ContactoRouteImport } from './routes/contacto'
 import { Route as CookiesRouteImport } from './routes/cookies'
 import { Route as HistoriaRouteImport } from './routes/historia'
+import { Route as PresskitRouteImport } from './routes/presskit'
 import { Route as PrivacidadRouteImport } from './routes/privacidad'
 import { Route as ProductosRouteImport } from './routes/productos'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
@@ -63,6 +64,11 @@ const CookiesRoute = CookiesRouteImport.update({
 const HistoriaRoute = HistoriaRouteImport.update({
   id: '/historia',
   path: '/historia',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PresskitRoute = PresskitRouteImport.update({
+  id: '/presskit',
+  path: '/presskit',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PrivacidadRoute = PrivacidadRouteImport.update({
@@ -114,6 +120,7 @@ export interface FileRoutesByFullPath {
   '/contacto': typeof ContactoRoute
   '/cookies': typeof CookiesRoute
   '/historia': typeof HistoriaRoute
+  '/presskit': typeof PresskitRoute
   '/privacidad': typeof PrivacidadRoute
   '/productos': typeof ProductosRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -130,6 +137,7 @@ export interface FileRoutesByTo {
   '/contacto': typeof ContactoRoute
   '/cookies': typeof CookiesRoute
   '/historia': typeof HistoriaRoute
+  '/presskit': typeof PresskitRoute
   '/privacidad': typeof PrivacidadRoute
   '/productos': typeof ProductosRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -149,6 +157,7 @@ export interface FileRoutesById {
   '/contacto': typeof ContactoRoute
   '/cookies': typeof CookiesRoute
   '/historia': typeof HistoriaRoute
+  '/presskit': typeof PresskitRoute
   '/privacidad': typeof PrivacidadRoute
   '/productos': typeof ProductosRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -168,6 +177,7 @@ export interface FileRouteTypes {
     | '/contacto'
     | '/cookies'
     | '/historia'
+    | '/presskit'
     | '/privacidad'
     | '/productos'
     | '/sitemap.xml'
@@ -184,6 +194,7 @@ export interface FileRouteTypes {
     | '/contacto'
     | '/cookies'
     | '/historia'
+    | '/presskit'
     | '/privacidad'
     | '/productos'
     | '/sitemap.xml'
@@ -202,6 +213,7 @@ export interface FileRouteTypes {
     | '/contacto'
     | '/cookies'
     | '/historia'
+    | '/presskit'
     | '/privacidad'
     | '/productos'
     | '/sitemap.xml'
@@ -221,6 +233,7 @@ export interface RootRouteChildren {
   ContactoRoute: typeof ContactoRoute
   CookiesRoute: typeof CookiesRoute
   HistoriaRoute: typeof HistoriaRoute
+  PresskitRoute: typeof PresskitRoute
   PrivacidadRoute: typeof PrivacidadRoute
   ProductosRoute: typeof ProductosRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
@@ -283,6 +296,13 @@ declare module '@tanstack/react-router' {
       path: '/historia'
       fullPath: '/historia'
       preLoaderRoute: typeof HistoriaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/presskit': {
+      id: '/presskit'
+      path: '/presskit'
+      fullPath: '/presskit'
+      preLoaderRoute: typeof PresskitRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/privacidad': {
@@ -378,6 +398,7 @@ const rootRouteChildren: RootRouteChildren = {
   ContactoRoute: ContactoRoute,
   CookiesRoute: CookiesRoute,
   HistoriaRoute: HistoriaRoute,
+  PresskitRoute: PresskitRoute,
   PrivacidadRoute: PrivacidadRoute,
   ProductosRoute: ProductosRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,

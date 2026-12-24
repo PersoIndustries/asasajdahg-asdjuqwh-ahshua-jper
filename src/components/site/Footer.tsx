@@ -73,6 +73,7 @@ export function Footer() {
             <Link to="/aviso-legal" className="hover:text-primary">{t("footer.legalNotice")}</Link>
             <Link to="/privacidad" className="hover:text-primary">{t("footer.privacy")}</Link>
             <Link to="/cookies" className="hover:text-primary">{t("footer.cookiesPolicy")}</Link>
+            <Link to="/presskit" className="hover:text-primary">Press kit</Link>
             <a href="/media/catalogo/creditos.html" className="hover:text-primary">Créditos de fotografías</a>
           </nav>
           <p>Fraga · Bajo Cinca · Huesca</p>
